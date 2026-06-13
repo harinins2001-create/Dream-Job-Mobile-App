@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "335314820520",
+    "project_id": "addvertisements-d2a10",
+    "storage_bucket": "addvertisements-d2a10.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:335314820520:android:bad2b6394719497905119d",
+        "android_client_info": {
+          "package_name": "com.example.dreamjobapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "335314820520-42c0sa0ss0165mujl9k437np8gff78bu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0ZviluqsbmX_fKLRsUliqNmKODh6Ok4w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "335314820520-42c0sa0ss0165mujl9k437np8gff78bu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
